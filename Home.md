@@ -1,0 +1,1 @@
+Welcome to the imx6rex-u-boot-2009.08 wiki!

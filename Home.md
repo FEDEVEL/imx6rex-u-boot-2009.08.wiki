@@ -9,7 +9,7 @@ Read more at: http://www.imx6rex.com/
 
 ***
 ###Setup Linux virtual machine
-Follow these steps
+Follow these steps:
 
 1. [Setup Ubuntu 9.04 Host](http://www.freescale.com/infocenter/topic/LHLTIB_UBUNTU/3862020.html)
 

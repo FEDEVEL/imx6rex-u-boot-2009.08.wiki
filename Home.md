@@ -7,6 +7,9 @@ Read more at: http://www.imx6rex.com/
 * Prepare uBoot for new platform
 * Build your first uBoot image
 
+***
+[[Setup Linux virtual machine|#Setup Linux virtual machine]]
+
 ###Setup Linux virtual machine
 Follow these steps
 [Setup Ubuntu 9.04 Host](http://www.freescale.com/infocenter/index.jsp?topic=%2FIMX6DQLXUG_SSD%2F2079152.html)

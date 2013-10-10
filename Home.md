@@ -30,3 +30,6 @@ CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011
 make ARCH=arm 
 CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011.12/fsl-linaro-toolchain/bin/arm-none-linux-gnueabi-
 ```
+
+###Prepare uBoot for new platform
+http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379564.html

@@ -36,7 +36,7 @@ CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011
 make ARCH=arm 
 CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011.12/fsl-linaro-toolchain/bin/arm-none-linux-gnueabi-
 ```
-This code was uploaded to Github as "Initial version"
+Initial build was successful and this code was uploaded to Github as "Initial version".
 
 ### Customize uBoot code
 Note: iMX6 Rex machine has been registered at: [http://www.arm.linux.org.uk/developer/machines/](http://www.arm.linux.org.uk/developer/machines/)

@@ -3,9 +3,8 @@ Read more at: http://www.imx6rex.com/
 
 ###What has been done & How to:
 * [Setup Linux virtual machine](wiki#setup-linux-virtual-machine)
-* [Test your setup: Build your first uBoot](wiki#test-your-setup-build-your-first-uboot)
-* Prepare uBoot for new platform
-* Build your first uBoot image
+* [Setup uBoot](wiki#setup-uboot)
+* [Build your first uBoot](wiki#build-your-first-uboot)
 
 ***
 ###Setup Linux virtual machine
@@ -15,7 +14,13 @@ Follow these steps
 
 2. [Install and Build LTIB](http://www.freescale.com/infocenter/topic/IMX6DQLXUG_SSD/2079152.html)
 
-###Test your setup: Build your first uBoot
+###Setup uBoot
+
+1. [Get uBoot sourcecode](http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379564.html)
+
+2. [Prepare uBoot for new iMX6 Rex platform] (http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379564.html)
+
+###Build your first uBoot
 ```
 ./ltib -m prep -p u-boot
 
@@ -30,6 +35,3 @@ CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011
 make ARCH=arm 
 CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011.12/fsl-linaro-toolchain/bin/arm-none-linux-gnueabi-
 ```
-
-###Prepare uBoot for new platform
-http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379564.html

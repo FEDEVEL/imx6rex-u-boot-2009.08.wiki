@@ -3,7 +3,7 @@ Read more at: http://www.imx6rex.com/
 
 ###What has been done & How to:
 * [Setup Linux virtual machine](wiki#setup-linux-virtual-machine)
-* Test your setup - Build your first uBoot
+* [Test your setup: Build your first uBoot](wiki#test-your-setup:-build-your-first-uboot)
 * Prepare uBoot for new platform
 * Build your first uBoot image
 
@@ -16,7 +16,7 @@ Follow these steps
 
 2. [Install and Build LTIB](http://www.freescale.com/infocenter/topic/IMX6DQLXUG_SSD/2079152.html)
 
-###Test your setup - Build your first uBoot
+###Test your setup: Build your first uBoot
 `./ltib -m prep -p u-boot
 
 cd rpm/BUILD/u-boot-2009.08

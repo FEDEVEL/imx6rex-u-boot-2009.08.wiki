@@ -2,17 +2,16 @@ iMX6 Rex is an open source hardware project.
 Read more at: http://www.imx6rex.com/
 
 ###What has been done & How to:
-* Setup Linux virtual machine
+* [Setup Linux virtual machine](wiki#setup-linux-virtual-machine)
 * Test your setup - Build your first uBoot
 * Prepare uBoot for new platform
 * Build your first uBoot image
 
 ***
-[Setup Linux virtual machine](wiki#setup-linux-virtual-machine)
 
 ###Setup Linux virtual machine
 Follow these steps
-[Setup Ubuntu 9.04 Host](http://www.freescale.com/infocenter/index.jsp?topic=%2FIMX6DQLXUG_SSD%2F2079152.html)
+[Setup Ubuntu 9.04 Host](http://www.freescale.com/infocenter/index.jsp topic=%2FIMX6DQLXUG_SSD%2F2079152.html)
 [Install and Build LTIB](http://www.freescale.com/infocenter/index.jsp?topic=%2Fimxsw%2Flinuxrm.html)
 
 ###Test your setup - Build your first uBoot

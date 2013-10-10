@@ -16,7 +16,8 @@ Follow these steps
 2. [Install and Build LTIB](http://www.freescale.com/infocenter/topic/IMX6DQLXUG_SSD/2079152.html)
 
 ###Test your setup: Build your first uBoot
-```./ltib -m prep -p u-boot
+```
+./ltib -m prep -p u-boot
 
 cd rpm/BUILD/u-boot-2009.08
 

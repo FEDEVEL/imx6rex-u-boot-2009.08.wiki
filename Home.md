@@ -17,7 +17,7 @@ Follow these steps:
 
 ###Setup uBoot
 
-1. [Get uBoot sourcecode](http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379564.html)
+1. [Get uBoot source code](http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379564.html)
 
 2. [Prepare uBoot for new iMX6 Rex platform] (http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379564.html)
 

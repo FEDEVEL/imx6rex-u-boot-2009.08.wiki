@@ -8,7 +8,7 @@ Read more at: http://www.imx6rex.com/
 * Build your first uBoot image
 
 ***
-[Setup Linux virtual machine](Setup Linux virtual machine)
+[Setup Linux virtual machine](#Setup Linux virtual machine)
 
 ###Setup Linux virtual machine
 Follow these steps

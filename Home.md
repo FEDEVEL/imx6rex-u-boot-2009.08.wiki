@@ -3,5 +3,25 @@ Read more at: http://www.imx6rex.com/
 
 ###What has been done & How to:
 * Setup Linux virtual machine
+* Test your setup - Build your first uBoot
 * Prepare uBoot for new platform
 * Build your first uBoot image
+
+###Setup Linux virtual machine
+Follow these steps
+[Setup Ubuntu 9.04 Host](http://www.freescale.com/infocenter/index.jsp?topic=%2FIMX6DQLXUG_SSD%2F2079152.html)
+[Install and Build LTIB](http://www.freescale.com/infocenter/index.jsp?topic=%2Fimxsw%2Flinuxrm.html)
+
+###Test your setup - Build your first uBoot
+`./ltib -m prep -p u-boot
+
+cd rpm/BUILD/u-boot-2009.08
+
+make ARCH=arm 
+CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011.12/fsl-linaro-toolchain/bin/arm-none-linux-gnueabi- distclean
+
+make ARCH=arm 
+CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011.12/fsl-linaro-toolchain/bin/arm-none-linux-gnueabi- mx6q_sabresd_config
+
+make ARCH=arm 
+CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011.12/fsl-linaro-toolchain/bin/arm-none-linux-gnueabi-`

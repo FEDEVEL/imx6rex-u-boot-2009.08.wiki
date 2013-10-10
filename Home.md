@@ -3,7 +3,7 @@ Read more at: http://www.imx6rex.com/
 
 ###What has been done & How to:
 * [Setup Linux virtual machine](wiki#setup-linux-virtual-machine)
-* [Test your setup: Build your first uBoot](wiki#test-your-setup:-build-your-first-uboot)
+* [Test your setup: Build your first uBoot](wiki#test-your-setup-build-your-first-uboot)
 * Prepare uBoot for new platform
 * Build your first uBoot image
 

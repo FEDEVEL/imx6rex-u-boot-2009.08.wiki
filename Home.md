@@ -5,6 +5,7 @@ Read more at: http://www.imx6rex.com/
 * [Setup Linux virtual machine](wiki#setup-linux-virtual-machine)
 * [Setup uBoot](wiki#setup-uboot)
 * [Build your first uBoot](wiki#build-your-first-uboot)
+* [Customize uBoot code](wiki#customize-uboot-code)
 
 ***
 ###Setup Linux virtual machine
@@ -35,3 +36,10 @@ CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011
 make ARCH=arm 
 CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011.12/fsl-linaro-toolchain/bin/arm-none-linux-gnueabi-
 ```
+
+### Customize uBoot code
+Note: iMX6 Rex machine has been registered at: [http://www.arm.linux.org.uk/developer/machines/](http://www.arm.linux.org.uk/developer/machines/)
+
+Machine ID info: mx6q_rex / MACH_MX6Q_REX / MX6Q_REX / 4777
+
+Follow [Customize iMX6 Board Code](http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379555.html)

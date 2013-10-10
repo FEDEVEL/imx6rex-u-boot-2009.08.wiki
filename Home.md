@@ -4,7 +4,7 @@ Read more at: http://www.imx6rex.com/
 ###What has been done & How to:
 * [Setup Linux virtual machine](wiki#setup-linux-virtual-machine)
 * [Setup uBoot](wiki#setup-uboot)
-* [Build your first uBoot](wiki#build-your-first-uboot)
+* [Build initial uBoot](wiki#build-initial-uboot)
 * [Customize uBoot code](wiki#customize-uboot-code)
 
 ***
@@ -21,7 +21,7 @@ Follow these steps:
 
 2. [Prepare uBoot for new iMX6 Rex platform] (http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379564.html)
 
-###Build your first uBoot
+###Build initial uBoot
 ```
 ./ltib -m prep -p u-boot
 

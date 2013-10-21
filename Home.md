@@ -22,6 +22,7 @@ Follow these steps:
 2. [Prepare uBoot for new iMX6 Rex platform] (http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379564.html)
 
 ###Build initial uBoot
+Note: I have created a script. Execture: ./build_u-boot.sh 
 ```
 ./ltib -m prep -p u-boot
 

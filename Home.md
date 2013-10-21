@@ -22,14 +22,14 @@ Follow these steps:
 2. [Prepare uBoot for new iMX6 Rex platform] (http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379564.html)
 
 ###Build initial uBoot
-I have created a script. To compile your uBoot just run it: 
+I have created a script. To compile your uBoot just run this 
 ```
 cd ltib/rpm/BUILD/u-boot-2009.08/
 
 ./build_u-boot.sh 
 ```
 
-From the script
+Here is, what is inside the script
 ```
 ./ltib -m prep -p u-boot
 

@@ -45,9 +45,16 @@ $ git branch
 //Add a new remote for your branch :
 $ git remote add <name_of_your_remote> <url>
 
+//Add file contents to the staging area
+$ git add .
+
+//Commit the changes
+$ git commit -m 'your comment here'
+
 //Push changes from your commit into your branch :
 $ git push origin <name_of_your_remote>
 
+//only use these if you know what you are doing :)
 //Delete a branch on your local filesytem :
 $ git branch -d <name_of_your_new_branch>
 

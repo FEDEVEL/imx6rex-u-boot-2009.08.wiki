@@ -23,3 +23,35 @@ git commit -m 'Readme update'
 
 git push origin master
 ```
+
+Creating branch
+```
+//be sure your master is be uptodate
+$ git pull origin master
+
+//Create the branch on your local machine :
+$ git branch <name_of_your_new_branch>
+
+//Push the branch on github :
+$ git push origin <name_of_your_new_branch>
+
+//Switch to your new branch :
+$ git checkout <name_of_your_new_branch>
+
+//When you want to commit something in your branch, be sure to be in your branch.
+//You can see all branches created by using
+$ git branch 
+
+//Add a new remote for your branch :
+$ git remote add <name_of_your_remote> <url>
+
+Push changes from your commit into your branch :
+//$ git push origin <name_of_your_remote>
+
+//Delete a branch on your local filesytem :
+$ git branch -d <name_of_your_new_branch>
+
+//Delete the branch on github :
+$ git push origin :<name_of_your_new_branch>
+//The only difference it's the : to say delete.
+```

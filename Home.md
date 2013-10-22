@@ -52,3 +52,14 @@ Note: iMX6 Rex machine has been registered at: [http://www.arm.linux.org.uk/deve
 Machine ID info: mx6q_rex / MACH_MX6Q_REX / MX6Q_REX / 4777
 
 Follow [Customize iMX6 Board Code](http://www.freescale.com/infocenter/topic/IMX6DQBSPPG/2379555.html)
+
+### Flashing uBoot to SPI via Serial console
+```
+//BE AWARE OF U-BOOT FILE LENGTH, YOU MAY WANT TO CHANGE THE 0x80000!!!
+mw.b 0x10800000 0xFF 0x800000 //fill the part of the DRAM where u-boot image will be loaded wit 0xFF
+loadb //enter u-boot into 
+//now use in your terminal: Load file -> Kermit -> Send -> select u-boot.bin file
+sf probe 3:2 //iMX6 Rex Boot SPI Flash is on ECSPI3 and CS2
+sf erase 0x0 0x80000 //erase SPI memory
+sf write 0x10800000 0x0 0x80000 //flash the u-boot from ram to SPI
+```

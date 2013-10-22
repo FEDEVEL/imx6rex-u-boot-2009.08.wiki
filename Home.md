@@ -64,7 +64,7 @@ sf erase 0x0 0x80000 //erase SPI memory
 sf write 0x10800000 0x0 0x80000 //flash the u-boot from ram to SPI
 ```
 
-### Programming eFUSES
+### Programming eFUSES - Example
 ```
 //UNLESS YOU ARE 100% SURE WHAT YOU ARE DOING,
 //NEVER EVER BLOW eFUSE WITH INDEX 0 !!!!
@@ -76,5 +76,10 @@ $ imxotp read 0
 
 //write eFuses
 $ imxotp blow --force 22 0x11223344 //program MAC address
- 
+```
+
+### Programming eFUSES - iMX6 Rex Booting from SPI
+```
+$ imxotp blow --force 5 0x2A000030
+$ imxotp blow --force 6 0x10
 ```

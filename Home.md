@@ -63,3 +63,18 @@ sf probe 3:2 //iMX6 Rex Boot SPI Flash is on ECSPI3 and CS2
 sf erase 0x0 0x80000 //erase SPI memory
 sf write 0x10800000 0x0 0x80000 //flash the u-boot from ram to SPI
 ```
+
+### Programming eFUSES
+```
+//UNLESS YOU ARE 100% SURE WHAT YOU ARE DOING,
+//NEVER EVER BLOW eFUSE WITH INDEX 0 !!!!
+//Note: The index is: eFUSE Address - 0x400 / 10 e.g. address 0x400 = index 0; 
+//address 0x450 = index 5; address 0x620 = index 22
+
+//read eFuses
+$ imxotp read 0
+
+//write eFuses
+$ imxotp blow --force 22 0x11223344 //program MAC address
+ 
+```

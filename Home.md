@@ -66,8 +66,8 @@ sf write 0x10800000 0x0 0x80000 //flash the u-boot from ram to SPI
 
 ### Programming eFUSES - Example
 ```
-//UNLESS YOU ARE 100% SURE WHAT YOU ARE DOING,
-//NEVER EVER BLOW eFUSE WITH INDEX 0 !!!!
+//UNLESS YOU ARE 100% SURE WHAT YOU ARE DOING, NEVER EVER USE THIS COMMAND
+//IF YOU DO SOMETHING WRONG, YOUR BOARD MAY NEVER BOOT AGAIN!!!
 //Note: The index is: eFUSE Address - 0x400 / 10 e.g. address 0x400 = index 0; 
 //address 0x450 = index 5; address 0x620 = index 22
 
@@ -80,6 +80,9 @@ $ imxotp blow --force 22 0x11223344 //program MAC address
 
 ### Programming eFUSES - iMX6 Rex Booting from SPI
 ```
+//!!BEAWARE: Once you blow a bit to 1, it can NOT be changed back to 0!!
+//BE SURE YOU ARE DOING IT RIGHT - THIS IS THE CORRECT SETTING FOR iMX6 REX SPI BOOT
+//THE iMX6 REX SPI IS CONNECTED TO ECSPI3 and CS2
 $ imxotp blow --force 5 0x2A000030
 $ imxotp blow --force 6 0x10
 ```

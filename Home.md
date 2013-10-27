@@ -56,7 +56,7 @@ Follow [Customize iMX6 Board Code](http://www.freescale.com/infocenter/topic/IMX
 ### Flashing uBoot to SPI via Serial console
 ```
 //BE AWARE OF U-BOOT FILE LENGTH, YOU MAY WANT TO CHANGE THE 0x80000!!!
-mw.b 0x10800000 0xFF 0x800000 //fill the part of the DRAM where u-boot image will be loaded wit 0xFF
+mw.b 0x10800000 0xFF 0x80000 //fill the part of the DRAM where u-boot image will be loaded wit 0xFF
 loadb //enter u-boot into 
 //now use in your terminal: Load file -> Kermit -> Send -> select u-boot.bin file
 sf probe 3:2 //iMX6 Rex Boot SPI Flash is on ECSPI3 and CS2

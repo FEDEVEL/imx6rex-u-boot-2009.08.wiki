@@ -104,7 +104,7 @@ saveenv
 //REBOOT now
 ```
 
-My latest printenv
+My latest printenv - boots from Ethernet
 ```
 Rex U-Boot > printenv
 baudrate=115200

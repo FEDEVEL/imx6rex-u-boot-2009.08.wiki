@@ -102,3 +102,4 @@ setenv bootargs 'console=ttymxc0,115200 root=/dev/nfs ip=dhcp nfsroot=192.168.0.
 setenv nfsroot '/home/fedevel/ltib/rootfs'
 saveenv
 //REBOOT now
+```

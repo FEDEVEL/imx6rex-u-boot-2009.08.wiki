@@ -96,8 +96,8 @@ setenv ethact FEC0
 setenv ethaddr 00:01:02:03:04:05 //you can use this for testing, but a proper mac address should be used
 setenv fec_addr 00:01:02:03:04:05 
 
-//be sure that your nfsroot is correct, check IP and path were your 
-//filesystem is located at your server machine
+//be sure that your nfsroot is correct, check the IP and path were your 
+//filesystem is located - should point to your machine where you compile the Linux and uBoot
 setenv bootargs 'console=ttymxc0,115200 root=/dev/nfs ip=dhcp nfsroot=192.168.0.86:/home/fedevel/ltib/rootfs,v3,tcp'
 setenv nfsroot '/home/fedevel/ltib/rootfs'
 saveenv

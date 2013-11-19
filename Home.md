@@ -103,3 +103,36 @@ setenv nfsroot '/home/fedevel/ltib/rootfs'
 saveenv
 //REBOOT now
 ```
+
+My latest printenv
+```
+Rex U-Boot > printenv
+baudrate=115200
+netmask=255.255.255.0
+loadaddr=0x10800000
+rd_loadaddr=(0x1300000)
+netdev=eth0
+uboot=u-boot.bin
+kernel=uImage
+bootargs_base=setenv bootargs console=ttymxc0,115200
+bootcmd_net=run bootargs_base bootargs_nfs; tftpboot ${loadaddr} ${kernel}; bootm
+bootargs_mmc=setenv bootargs ${bootargs} ip=dhcp root=/dev/mmcblk0p1 rootwait
+bootcmd_mmc=run bootargs_base bootargs_mmc; mmc dev 3; mmc read ${loadaddr} 0x800 0x2000; bootm
+bootcmd=run bootcmd_net
+bootdelay=5
+ethact=FEC0
+ethprime=FEC0
+ipaddr=192.168.0.150
+serverip=192.168.0.86
+bootargs_nfs=setenv bootargs ${bootargs} root=/dev/nfs rootdelay=4 ip=dhcp nfsroot=${serverip}:${nfsroot},v3,tcp
+nfsroot=/home/fedevel/ltib/rootfs
+stdin=serial
+stdout=serial
+stderr=serial
+bootargs=console=ttymxc0,115200 root=/dev/nfs rootdelay=4 ip=dhcp nfsroot=192.168.0.86:/home/fedevel/ltib/rootfs,v3,tcp
+ethaddr=00:01:02:03:04:05
+fec_addr=00:01:02:03:04:05
+
+Environment size: 900/8188 bytes
+Rex U-Boot >
+```

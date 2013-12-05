@@ -42,14 +42,78 @@ Function setup_pmic_voltages() was deleted. Is used for pmic, which we is not us
 
 Function s32 spi_get_cfg(), spi_io_init updated by RF.
 
-NAND is not used.
+NAND is not used - deleted from c file and also from h.
 
+Beware SATA #define is commented in h file.
 
+MMC deleted not used (SD1 and SD4).
+To SD2 added data signals 4-7. Added also SD2_ACT.
+```
+iomux_v3_cfg_t usdhc2_pads[] = {
+	MX6Q_PAD_SD2_CLK__USDHC2_CLK,
+	MX6Q_PAD_SD2_CMD__USDHC2_CMD,
+	MX6Q_PAD_SD2_DAT0__USDHC2_DAT0,
+	MX6Q_PAD_SD2_DAT1__USDHC2_DAT1,
+	MX6Q_PAD_SD2_DAT2__USDHC2_DAT2,
+	MX6Q_PAD_SD2_DAT3__USDHC2_DAT3,
+	MX6Q_PAD_NANDF_D4__USDHC2_DAT4,
+	MX6Q_PAD_NANDF_D5__USDHC2_DAT5,
+	MX6Q_PAD_NANDF_D6__USDHC2_DAT6,
+	MX6Q_PAD_NANDF_D7__USDHC2_DAT7,
+	MX6Q_PAD_GPIO_6__USDHC2_LCTL,
+};
+```
+Deleted definition of signals SD3_DATA4-7.
 
+SD2 was set to 4 bit operation. It this will work try to set this setting to 
+```
+#define CONFIG_MMC_8BIT_PORTS   0x2
+```
+and test it with 4bit SD card.
 
+Set proper number of MMC devices with changing the directive:
+```
+#define CONFIG_SYS_FSL_USDHC_NUM        2
+```
 
+Function usdhc_gpio_init() has been updated to number of SD intrfaces for iMX6 Rex (2) - was deleted case branches for not used interfaces (SD1 and SD4).
 
+EPDC function within directive CONFIG_MXC_EPDC was deleted.
 
+Need to be updated: in function setup_lvds_poweron() need to be set signals LVDS_EN and LVDS_BLON as enable signals. They are outputs of GPIO expander. Define use of expander similarily like in this file:
+```
+u-boot-2009.08/include/configs/XPEDITE5170.h:#define CONFIG_PCA953X
+```
 
+Need to set CPU GPIO pins.
 
+LVDS:
+CABC_EN1 is not used by iMX6 Rex - it will not be initialized. Also was deleted it's disabling
 
+Added to mach-types.h iMX6 Rex directive:
+```
+#define MACH_TYPE_MX6Q_REX             4777
+```
+and used in board init.
+
+Created function mx6_rex_board_rev_name() which read values of variant resistors.
+Need to configure pins as GPIO pins first:
+
+Gpio pins are default set as inputs. Will be there need to wait after setting GPIO function of pads to settle the voltage?
+```
+int mx6_rex_board_rev_name(void)
+{
+	u32 reg;
+	int ret;
+
+	mxc_iomux_v3_setup_pad(MX6Q_PAD_EIM_A17__GPIO_2_21); // board variant 0
+	mxc_iomux_v3_setup_pad(MX6Q_PAD_EIM_A16__GPIO_2_22); // board variant 1
+
+	reg = readl(GPIO2_BASE_ADDR + GPIO_PSR);
+
+	ret = (reg & (1<<21)) >> 21; // board variant 0
+	ret += (reg & (1<<22)) >> 21; // board variant 1
+	
+	return ret;
+}
+```

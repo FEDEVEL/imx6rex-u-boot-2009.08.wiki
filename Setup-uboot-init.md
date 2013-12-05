@@ -4,4 +4,4 @@ The Pads, which function will be changed, needs to be first checked first in
 ```
 
 List of changes:
-*[SATA was not changed]
+* [SATA was not changed]

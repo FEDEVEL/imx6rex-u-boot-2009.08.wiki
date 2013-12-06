@@ -99,16 +99,24 @@ and used in board init.
 Created function mx6_rex_board_rev_name() which read values of variant resistors.
 Need to configure pins as GPIO pins first:
 
-Gpio pins are default set as inputs. Will be there need to wait after setting GPIO function of pads to settle the voltage?
+Changing Mux pad control of pad: Create updated definition of pad function:
+
+```
+iomux_v3_cfg_t enet_reset = (MX6Q_PAD_EIM_D23__GPIO_3_23 & ~MUX_PAD_CTRL_MASK) | MUX_PAD_CTRL(0x48);
+iomux_v3_cfg_t enet_reset = (MX6Q_PAD_EIM_D23__GPIO_3_23 & ~MUX_PAD_CTRL_MASK) | MUX_PAD_CTRL(PAD_CTL_SPEED_LOW + PAD_CTL_DSE_240ohm);
+```
+First cleared with mask MUX_PAD_CTRL and then set with new value. Use predefined constants from iomux-v3.h file instead of single number. When there is only need to set a few parameters and let another as they are, you don't need to clear all settings with & ~MUX_PAD_CTRL_MASK.
+
+Gpio pins are default set as inputs. To get correct value of variant disable pull up (PKE = 0 in IOMUXC_SW_PAD_CTL_PAD_EIM_ADDR17 and IOMUXC_SW_PAD_CTL_PAD_EIM_ADDR16.
 ```
 int mx6_rex_board_rev_name(void)
 {
 	u32 reg;
 	int ret;
 
-	mxc_iomux_v3_setup_pad(MX6Q_PAD_EIM_A17__GPIO_2_21); // board variant 0
-	mxc_iomux_v3_setup_pad(MX6Q_PAD_EIM_A16__GPIO_2_22); // board variant 1
-
+	// iMX6 Rex: setting GPIO function of pad; disabling internal pull up
+	mxc_iomux_v3_setup_pad(MX6Q_PAD_EIM_A17__GPIO_2_21 & MUX_PAD_CTRL(~PAD_CTL_PKE)); // board variant 0
+	mxc_iomux_v3_setup_pad(MX6Q_PAD_EIM_A16__GPIO_2_22 & MUX_PAD_CTRL(~PAD_CTL_PKE)); // board variant 1
 	reg = readl(GPIO2_BASE_ADDR + GPIO_PSR);
 
 	ret = (reg & (1<<21)) >> 21; // board variant 0

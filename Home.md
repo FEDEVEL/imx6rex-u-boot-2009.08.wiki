@@ -173,7 +173,7 @@ stderr=serial
 Environment size: 989/8188 bytes
 Rex U-Boot >
 ```
-### Filesystem from SD image from Ethernet
+### Booting - filesystem from SD image from Ethernet
 ```
 tftp 0x10800000 uImage
 run bootargs_base bootargs_mmc; bootm 0x10800000

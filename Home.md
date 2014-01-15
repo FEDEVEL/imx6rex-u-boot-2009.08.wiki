@@ -136,3 +136,45 @@ fec_addr=00:01:02:03:04:05
 Environment size: 900/8188 bytes
 Rex U-Boot >
 ```
+### Booting from SD
+```
+run bootargs_base bootargs_mmc; mmc dev 2; ext2load mmc 2 0x10800000 uImage 3850776; bootm 0x10800000
+```
+Printenv - boots from SD
+```
+Rex U-Boot > printenv
+baudrate=115200
+netmask=255.255.255.0
+loadaddr=0x10800000
+rd_loadaddr=(0x1300000)
+netdev=eth0
+uboot=u-boot.bin
+kernel=uImage
+bootargs_base=setenv bootargs console=ttymxc0,115200
+bootcmd_net=run bootargs_base bootargs_nfs; tftpboot ${loadaddr} ${kernel}; bootm
+bootdelay=5
+ethact=FEC0
+ethprime=FEC0
+serverip=192.168.0.86
+ethaddr=00:01:02:03:04:05
+fec_addr=00:01:02:03:04:05
+nfsroot=/home/fedevel/boundary_fs
+ipaddr=192.168.10.100
+gatewayip=192.168.10.1
+bootargs_nfs=setenv bootargs ${bootargs} root=/dev/nfs rootdelay=4 ip=dhcp nfsroot=${serverip}:${nfsroot},v3,tcp video=mxcfb0:dev=ldb,LDB-XGA,if=RGB666 vmalloc=400M fbmem=28M fbcon=28M
+bootcmd=run bootcmd_mmc
+bootargs=console=ttymxc0,115200 ip=dhcp root=/dev/mmcblk0p1 rootwait
+bootcmd_mmc=run bootargs_base bootargs_mmc; mmc dev 2; ext2load mmc 2 0x10800000 uImage 3850776; bootm 0x10800000
+bootargs_mmc=setenv bootargs ${bootargs} ip=192.168.10.100:::255.255.255.0 root=/dev/mmcblk0p1 rootwait
+stdin=serial
+stdout=serial
+stderr=serial
+
+Environment size: 989/8188 bytes
+Rex U-Boot >
+```
+### Filesystem from SD image from Ethernet
+```
+tftp 0x10800000 uImage
+run bootargs_base bootargs_mmc; bootm 0x10800000
+```

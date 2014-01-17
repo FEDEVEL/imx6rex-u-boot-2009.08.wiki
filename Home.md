@@ -178,3 +178,12 @@ Rex U-Boot >
 tftp 0x10800000 uImage
 run bootargs_base bootargs_mmc; bootm 0x10800000
 ```
+### Automatical ping before starting kernel
+Ping (as an u-boot command) needs to be called within line where command 'run' is used (this line is also separated by semicolons). Do not add this command to the line where too many command are already located (you will get a warning, if you attempt to do it).
+```
+setenv bootcmd 'ping 192.168.10.110; run bootcmd_mmc'
+```
+Printenv - boots from SD
+```
+TODO: Add printenv, when Rex will be rebooted
+```

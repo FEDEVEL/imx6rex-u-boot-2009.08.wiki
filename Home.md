@@ -173,18 +173,8 @@ stderr=serial
 Environment size: 989/8188 bytes
 Rex U-Boot >
 ```
-### Booting - filesystem from SD image from Ethernet
+### Booting - kernel downloaded from server, filesystem used from SD
 ```
-tftp 0x10800000 uImage
-run bootargs_base bootargs_mmc; bootm 0x10800000
-```
-### Automatical ping network address before starting kernel
-Ping (as an u-boot command) needs to be called within a line where the command 'run' is used (this line is also separated by semicolons). Do not add this command to the line where too many commanda are already located (you will get a warning, if you attempt to do it).
-```
-setenv bootcmd 'ping 192.168.10.110; run bootcmd_mmc'
-saveenv
-```
-Printenv - boots from SD
-```
-TODO: Add printenv, when Rex will be rebooted
+Rex U-Boot > tftp 0x10800000 uImage
+Rex U-Boot > run bootargs_base bootargs_mmc; bootm 0x10800000
 ```

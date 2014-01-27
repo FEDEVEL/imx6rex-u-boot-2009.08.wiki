@@ -78,6 +78,16 @@ $ imxotp read 0
 $ imxotp blow --force 22 0x11223344 //program MAC address
 ```
 
+### Programming eFUSES - MAC Address
+```
+//!!BEAWARE: Once you blow a bit to 1, it can NOT be changed back to 0!!
+// Voipac MAC addresses start from 00:0d:15
+// iMX6 Rex available MAC Addresses from 00:0d:15:00:bc:4a to 00:0d:15:00:bc:53
+
+// example MAC Address: 00:0d:15:00:bc:4a
+imxotp blow --force 22 0x1500bc4a
+imxotp blow --force 23 0x000d
+```
 ### Programming eFUSES - iMX6 Rex Booting from SPI
 ```
 //!!BEAWARE: Once you blow a bit to 1, it can NOT be changed back to 0!!

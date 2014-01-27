@@ -1,4 +1,8 @@
-The Pads, which function will be changed, needs to be first checked first in
+The file for iMX6 Rex u-bbot config is located at (in Ubuntu 9.04 for Freescale iMX6):
+```
+tlib/rpm/BUILD/u-boot-2009.08/board/freescale/mx6q_rex/mx6q+rex.c
+```
+When changing function of a pin always copy a string from h file:
 ```
 ~/tlib/rpm/BUILD/u-boot-2009.08/include/asm/arch-mx6/mx6_pins.h
 ```

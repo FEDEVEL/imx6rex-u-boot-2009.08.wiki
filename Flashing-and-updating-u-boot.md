@@ -44,9 +44,9 @@ $ imxotp blow --force 6 0x10
 ```
 ####The settings description:
 flash to Address 0x450 0x2A000030:
-*0x450[7:0] BOOT_CFG1 - 0x30: Override Pad Settings; BT_TOGGLEMODE = 1 - Toggle-Mode NAND
-*0x450[15:8] BOOT_CFG2 - 0x00
-*0x450[23:16] BOOT_CFG3 - 0x00
-*0x450[31:24] BOOT_CFG2 - 0x2A: Port Select = 010 - eCSPI3; SPI Addressing = 1 - 3-bytes(24-bit); CS select = 10 - CS#2
+* 0x450[7:0] BOOT_CFG1 - 0x30: Override Pad Settings; BT_TOGGLEMODE = 1 - Toggle-Mode NAND
+* 0x450[15:8] BOOT_CFG2 - 0x00
+* 0x450[23:16] BOOT_CFG3 - 0x00
+* 0x450[31:24] BOOT_CFG2 - 0x2A: Port Select = 010 - eCSPI3; SPI Addressing = 1 - 3-bytes(24-bit); CS select = 10 - CS#2
 flash to Address 0x460 0x10:
-*0x460[7:0] BOOT_CFG1 - 0x10: BT_FUSE_SEL = 1
+* 0x460[7:0] BOOT_CFG1 - 0x10: BT_FUSE_SEL = 1

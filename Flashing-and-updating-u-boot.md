@@ -77,7 +77,7 @@ $ setenv bootcmd_mmc 'run bootargs_base bootargs_mmc; mmc dev 2; ext2load mmc 2 
 $ setenv bootcmd 'ping 192.168.10.110; run bootcmd_mmc'
 $ saveenv
 ```
-Note: ping is needed to temporarily fix the ethernet software issue.
+Note: The ping command is needed to temporarily fix the ethernet software issue.
 
 Note: If the SD card will be mounted in Hinge-manual insertion SD socket replace the last two setenv commands:
 ```

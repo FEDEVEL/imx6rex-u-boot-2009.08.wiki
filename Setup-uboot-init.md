@@ -12,13 +12,6 @@ When changing function of a pin always copy a string from h file:
 ```
 ~/tlib/rpm/BUILD/u-boot-2009.08/include/asm/arch-mx6/mx6_pins.h
 ```
-List of checking:
-* SATA was not changed
-* UART checked (right pad for desired function)  (was already working)
-* I2C:
-I2C1 set up correctly
-I2C2 set up correctly
-##Provided changes:
 ###I2C
 ####setup_i2c()
 changed name of I2C3 macros:

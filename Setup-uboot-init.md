@@ -14,7 +14,7 @@ When changing function of a pin always copy a string from h file:
 ```
 ###I2C
 ####setup_i2c()
-changed name of I2C3 macros:
+changed name of I2C3 macros (in header file):
 ```
 #define I2C3_SCL_GPIO3_3_BIT_MASK   (1 << 3)
 #define I2C3_SDA_GPIO3_6_BIT_MASK   (1 << 6)

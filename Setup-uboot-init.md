@@ -4,7 +4,7 @@ The file for the iMX6 Rex U-boot config is located at (in Ubuntu 9.04 for Freesc
 ```
 ~/tlib/rpm/BUILD/u-boot-2009.08/board/freescale/mx6q_rex/mx6q+rex.c
 ```
-Config file is located at:
+Config header file is located at:
 ```
 ~/tlib/rpm/BUILD/u-boot-2009.08/include/configs/mx6q_rex.h
 ```

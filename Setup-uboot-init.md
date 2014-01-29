@@ -1,4 +1,4 @@
-The file for iMX6 Rex u-bbot config is located at (in Ubuntu 9.04 for Freescale iMX6):
+The file for the iMX6 Rex U-boot config is located at (in Ubuntu 9.04 for Freescale iMX6):
 ```
 tlib/rpm/BUILD/u-boot-2009.08/board/freescale/mx6q_rex/mx6q+rex.c
 ```

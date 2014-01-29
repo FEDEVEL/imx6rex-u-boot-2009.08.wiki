@@ -1,4 +1,5 @@
 Note: This list are changed provided by mm, previous changed made by rf are not described here.
+###Location of changed files:
 The file for the iMX6 Rex U-boot config is located at (in Ubuntu 9.04 for Freescale iMX6):
 ```
 ~/tlib/rpm/BUILD/u-boot-2009.08/board/freescale/mx6q_rex/mx6q+rex.c

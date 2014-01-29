@@ -14,7 +14,8 @@ List of checking:
 I2C1 set up correctly
 I2C2 set up correctly
 
-Provided changes: in function setup_i2c()
+###Provided changes:
+In function setup_i2c()
 changed name of I2C3 macros:
 ```
 #define I2C3_SCL_GPIO3_3_BIT_MASK   (1 << 3)

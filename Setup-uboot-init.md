@@ -20,8 +20,9 @@ changed name of I2C3 macros (in header file):
 #define I2C3_SDA_GPIO3_6_BIT_MASK   (1 << 6)
 ```
 I2C3 setup has been moved in Rex to another pad:
-used pad D24 (Ball Name: EIM_D18) as I2C3_SDA:
-used pad F21 (Ball Name: EIM_D17) as I2C3_SCL
+used pad D24 (Ball Name: EIM_D18) as I2C3_SDA;
+used pad F21 (Ball Name: EIM_D17) as I2C3_SCL.
+
 This pad for iMX6Q u-bbot version is not used, but in iMX6DL version is used in setup_epdc_power (which don't affect Q version, but in future needs to be updated; it was mark as a note).
 ```
 mxc_iomux_v3_setup_pad(MX6Q_PAD_EIM_D18__I2C3_SDA);

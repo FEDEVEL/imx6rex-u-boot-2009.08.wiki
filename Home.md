@@ -63,7 +63,15 @@ sf probe 3:2 //iMX6 Rex Boot SPI Flash is on ECSPI3 and CS2
 sf erase 0x0 0x80000 //erase SPI memory
 sf write 0x10800000 0x0 0x80000 //flash the u-boot from ram to SPI
 ```
-
+### Flashing uBoot to SPI via Ethernet
+```
+//BE AWARE OF U-BOOT FILE LENGTH, YOU MAY WANT TO CHANGE THE 0x80000!!!
+mw.b 0x10800000 0xFF 0x80000 //fill the part of the DRAM where u-boot image will be loaded wit 0xFF
+tftp 0x10800000 u-boot.bin //download uboot from your server
+sf probe 3:2 //iMX6 Rex Boot SPI Flash is on ECSPI3 and CS2
+sf erase 0x0 0x80000 //erase SPI memory
+sf write 0x10800000 0x0 0x80000 //flash the u-boot from ram to SPI
+```
 ### Programming eFUSES - Example
 ```
 //UNLESS YOU ARE 100% SURE WHAT YOU ARE DOING, NEVER EVER USE THIS COMMAND

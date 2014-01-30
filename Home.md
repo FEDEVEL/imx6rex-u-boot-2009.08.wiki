@@ -195,6 +195,11 @@ stderr=serial
 Environment size: 989/8188 bytes
 Rex U-Boot >
 ```
+### Booting - kernel downloaded from SD, filesystem used from SATA
+```
+setenv bootcmd_mmc 'run bootargs_base bootargs_mmc; mmc dev 1; ext2load mmc 1 0x10800000 uImage 3850776; bootm 0x10800000'
+setenv bootargs_mmc 'setenv bootargs ${bootargs} ip=192.168.10.99:::255.255.255.0 root=/dev/sda1 rootwait'
+```
 ### Booting - kernel downloaded from server, filesystem used from SD
 ```
 Rex U-Boot > tftp 0x10800000 uImage

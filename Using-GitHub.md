@@ -58,6 +58,11 @@ $ git commit -m 'your comment here'
 $ git push origin <name_of_your_remote>
 ```
 
+Download the latest code from github
+```
+$ git fetch origin
+$ git reset --hard origin/master
+```
 Delete branch
 ```
 //only use these if you know what you are doing :)

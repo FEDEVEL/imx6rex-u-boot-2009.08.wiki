@@ -60,6 +60,10 @@ $ git diff origin/uboot_initial_changes
 //Push changes from your commit into your branch :
 $ git push origin uboot_initial_changes
 ```
+Synchronize your local source code from github, keep your local changes
+```
+$ git pull origin uboot_initial_changes
+```
 
 Download the latest code from github
 ```

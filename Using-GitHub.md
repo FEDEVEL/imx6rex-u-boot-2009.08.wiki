@@ -46,6 +46,11 @@ $ git branch
 $ git remote add <name_of_your_remote> <url>
 ```
 
+Check the changes before uploading to GitHub
+```
+git diff origin/uboot_initial_changes
+```
+
 Upload the changes to GitHub
 ```
 //Add file contents to the staging area

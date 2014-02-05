@@ -57,9 +57,6 @@ $ git commit -m 'your comment here'
 //Check the changes before uploading them
 $ git diff origin/uboot_initial_changes
 
-// To cancel the changes
-$ git reset HEAD --
-
 //Push changes from your commit into your branch :
 $ git push origin uboot_initial_changes
 ```

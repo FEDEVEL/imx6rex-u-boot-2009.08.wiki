@@ -58,7 +58,7 @@ $ git commit -m 'your comment here'
 $ git diff origin/uboot_initial_changes
 
 //Push changes from your commit into your branch :
-$ git push origin <name_of_your_remote>
+$ git push origin uboot_initial_changes
 ```
 
 Download the latest code from github

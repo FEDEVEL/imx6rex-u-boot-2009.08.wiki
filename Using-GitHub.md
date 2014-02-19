@@ -82,7 +82,9 @@ $ git push origin :<name_of_your_new_branch>
 ```
 
 Change github user
+```
 //check current user
 $ git config user.email
 //change user
 $ git config --global user.email "me@here.com"
+```

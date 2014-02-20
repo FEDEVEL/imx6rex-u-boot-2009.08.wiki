@@ -205,3 +205,9 @@ setenv bootargs_mmc 'setenv bootargs ${bootargs} ip=192.168.10.99:::255.255.255.
 Rex U-Boot > tftp 0x10800000 uImage
 Rex U-Boot > run bootargs_base bootargs_mmc; bootm 0x10800000
 ```
+### Booting - kernel downloaded SD, filesystem used from SATA
+```
+Rex U-Boot > setenv bootargs_sata 'setenv bootargs ${bootargs} ip=dhcp root=/dev/sda1 rootwait'
+Rex U-Boot > setenv bootcmd_sata 'run bootargs_base bootargs_sata; mmc dev 1; ext2load mmc 1 0x10800000 uImage 3850776; bootm 0x10800000'
+Rex U-Boot > setenv bootcmd 'ping 192.168.10.1; run bootcmd_sata'
+```

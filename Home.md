@@ -11,9 +11,9 @@ Read more at: http://www.imx6rex.com/
 ###Setup Linux virtual machine
 Follow these steps:
 
-1. Download documentation
-https://www.freescale.com/webapp/Download?colCode=L3.0.35_4.1.0_LINUX_DOCS&location=null&fpsp=1&Parent_nodeId=1337695836026701499367&Parent_pageType=product&Parent_nodeId=1337695836026701499367&Parent_pageType=product
-2. Read Setting_Up_LTIB_Host
+1. Download documentation [L3.0.35_4.1.0_LINUX_DOCS]
+(https://www.freescale.com/webapp/Download?colCode=L3.0.35_4.1.0_LINUX_DOCS&location=null&fpsp=1&Parent_nodeId=1337695836026701499367&Parent_pageType=product&Parent_nodeId=1337695836026701499367&Parent_pageType=product)
+2. Read Setting_Up_LTIB_Host.pdf
 
 2. [Install and Build LTIB](http://www.freescale.com/infocenter/topic/IMX6DQLXUG_SSD/2079152.html)
 

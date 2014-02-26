@@ -13,9 +13,10 @@ Follow these steps:
 
 1. Download documentation [L3.0.35_4.1.0_LINUX_DOCS]
 (https://www.freescale.com/webapp/Download?colCode=L3.0.35_4.1.0_LINUX_DOCS&location=null&fpsp=1&Parent_nodeId=1337695836026701499367&Parent_pageType=product&Parent_nodeId=1337695836026701499367&Parent_pageType=product)
-2. Read Setting_Up_LTIB_Host.pdf
+2. Read and follow: Setting_Up_LTIB_Host.pdf
+3. Download Source codes [L3.0.35_4.1.0_SOURCE_BSP](https://www.freescale.com/webapp/Download?colCode=L3.0.35_4.1.0_ER_SOURCE_BSP&appType=license&location=null&fpsp=1&WT_TYPE=Board%20Support%20Packages&WT_VENDOR=FREESCALE&WT_FILE_FORMAT=gz&WT_ASSET=Downloads&sr=74&Parent_nodeId=1337695836026701499367&Parent_pag)
 
-2. [Install and Build LTIB](http://www.freescale.com/infocenter/topic/IMX6DQLXUG_SSD/2079152.html)
+2. Read and follow: i.MX_6Dual6Quad_SABRE-SD_Linux_User's_Guide.pdf
 
 ###Setup uBoot
 

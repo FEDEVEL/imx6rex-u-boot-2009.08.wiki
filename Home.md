@@ -17,9 +17,9 @@ Follow these steps:
 3. Read and follow: Setting_Up_LTIB_Host.pdf
 4. Download Source codes [L3.0.35_4.1.0_SOURCE_BSP](https://www.freescale.com/webapp/Download?colCode=L3.0.35_4.1.0_ER_SOURCE_BSP&appType=license&location=null&fpsp=1&WT_TYPE=Board%20Support%20Packages&WT_VENDOR=FREESCALE&WT_FILE_FORMAT=gz&WT_ASSET=Downloads&sr=74&Parent_nodeId=1337695836026701499367&Parent_pag)
 5. sudo apt-get install texinfo
-6. sudo apt-get install texinfo-latex-base
+6. sudo apt-get install texlive-latex-base
 7. sudo gedit /etc/texmf/fmt.d/10texlive-latex-base.cnf (comment out the two lines which are there)
-8. sudo apt-get install texinfo-latex-base
+8. sudo apt-get install texlive-latex-base
 9. sudo apt-get install texlive
 10. Read and follow: i.MX_6Dual6Quad_SABRE-SD_Linux_User's_Guide.pdf
 

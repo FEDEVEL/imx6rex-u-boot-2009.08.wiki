@@ -10,6 +10,7 @@ Read more at: http://www.imx6rex.com/
 ***
 ###Setup Linux virtual machine
 Follow these steps:
+
 1. [Download Ubuntu 9.04] (http://old-releases.ubuntu.com/releases/9.04/ubuntu-9.04-desktop-i386.iso)
 2. Download documentation [L3.0.35_4.1.0_LINUX_DOCS]
 (https://www.freescale.com/webapp/Download?colCode=L3.0.35_4.1.0_LINUX_DOCS&location=null&fpsp=1&Parent_nodeId=1337695836026701499367&Parent_pageType=product&Parent_nodeId=1337695836026701499367&Parent_pageType=product)

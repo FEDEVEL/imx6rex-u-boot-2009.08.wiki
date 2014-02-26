@@ -10,13 +10,18 @@ Read more at: http://www.imx6rex.com/
 ***
 ###Setup Linux virtual machine
 Follow these steps:
-
-1. Download documentation [L3.0.35_4.1.0_LINUX_DOCS]
+1. [Download Ubuntu 9.04] (http://old-releases.ubuntu.com/releases/9.04/ubuntu-9.04-desktop-i386.iso)
+2. Download documentation [L3.0.35_4.1.0_LINUX_DOCS]
 (https://www.freescale.com/webapp/Download?colCode=L3.0.35_4.1.0_LINUX_DOCS&location=null&fpsp=1&Parent_nodeId=1337695836026701499367&Parent_pageType=product&Parent_nodeId=1337695836026701499367&Parent_pageType=product)
-2. Read and follow: Setting_Up_LTIB_Host.pdf
-3. Download Source codes [L3.0.35_4.1.0_SOURCE_BSP](https://www.freescale.com/webapp/Download?colCode=L3.0.35_4.1.0_ER_SOURCE_BSP&appType=license&location=null&fpsp=1&WT_TYPE=Board%20Support%20Packages&WT_VENDOR=FREESCALE&WT_FILE_FORMAT=gz&WT_ASSET=Downloads&sr=74&Parent_nodeId=1337695836026701499367&Parent_pag)
+3. Read and follow: Setting_Up_LTIB_Host.pdf
+4. Download Source codes [L3.0.35_4.1.0_SOURCE_BSP](https://www.freescale.com/webapp/Download?colCode=L3.0.35_4.1.0_ER_SOURCE_BSP&appType=license&location=null&fpsp=1&WT_TYPE=Board%20Support%20Packages&WT_VENDOR=FREESCALE&WT_FILE_FORMAT=gz&WT_ASSET=Downloads&sr=74&Parent_nodeId=1337695836026701499367&Parent_pag)
+5. sudo apt-get install texinfo
+6. sudo apt-get install texinfo-latex-base
+7. sudo gedit /etc/texmf/fmt.d/10texlive-latex-base.cnf (comment out the two lines which are there)
+8. sudo apt-get install texinfo-latex-base
+9. sudo apt-get install texlive
+10. Read and follow: i.MX_6Dual6Quad_SABRE-SD_Linux_User's_Guide.pdf
 
-2. Read and follow: i.MX_6Dual6Quad_SABRE-SD_Linux_User's_Guide.pdf
 
 ###Setup uBoot
 

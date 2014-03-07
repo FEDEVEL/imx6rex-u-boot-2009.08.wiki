@@ -88,3 +88,15 @@ $ git config user.email
 //change user
 $ git config --global user.email "me@here.com"
 ```
+
+Clone specific branch from github (e.g. first source code installation)
+```
+fedevel@fedevel-ubuntu:~/ltib/rpm/BUILD$ git clone -b uboot_initial_changes https://github.com/FEDEVEL/imx6rex-u-boot-2009.08.git
+Cloning into 'imx6rex-u-boot-2009.08'...
+remote: Reusing existing pack: 7114, done.
+remote: Total 7114 (delta 0), reused 0 (delta 0)
+Receiving objects: 100% (7114/7114), 28.22 MiB | 580.00 KiB/s, done.
+Resolving deltas: 100% (2526/2526), done.
+Checking connectivity... done.
+fedevel@fedevel-ubuntu:~/ltib/rpm/BUILD$ 
+```

@@ -99,4 +99,8 @@ Receiving objects: 100% (7114/7114), 28.22 MiB | 580.00 KiB/s, done.
 Resolving deltas: 100% (2526/2526), done.
 Checking connectivity... done.
 fedevel@fedevel-ubuntu:~/ltib/rpm/BUILD$ 
+
+//get particular commit
+cd imx6rex-u-boot-2009.08
+git checkout 11e7bdf1eb9643ad95aedd393da10d815a5fe126
 ```

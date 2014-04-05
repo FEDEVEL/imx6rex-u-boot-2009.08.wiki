@@ -48,6 +48,12 @@ $ git remote add <name_of_your_remote> <url>
 
 Upload the changes to GitHub
 ```
+//Check current user name
+$ git config user.email
+
+//Check current branch
+$ git branch 
+
 //Add file contents to the staging area
 $ git add .
 

@@ -42,6 +42,7 @@ git add .
 git branch
 git diff origin/initial_changes
 git commit -m 'Initial change: Board name change'
+git push origin initial_changes
 ```
 
 If you can see the change in github correctly, you can also try re-compile uboot. Have a look if you will see the new board name:

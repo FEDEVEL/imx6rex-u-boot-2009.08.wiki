@@ -16,9 +16,10 @@ mv .git orig.git
 git init
 git add .
 git commit -m 'Initial version'
-git remote add origin https://github.com/FEDEVEL/imx6rex-yocto-uboot-sabresd.git
-git push -f origin master
+git remote add origin https://github.com/FEDEVEL/imx6-uboot-2014.01.git
+git push -u origin master
 ```
+If you have problems to use -u, for a new repository, you can also use 'git push -f origin master'. Do not use -f for existing repository, it may rewrite it!
 
 Start a new branch called "initial_changes"
 ```

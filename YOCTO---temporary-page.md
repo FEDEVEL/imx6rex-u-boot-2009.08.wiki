@@ -27,7 +27,7 @@ git branch initial_changes
 git push origin initial_changes
 git checkout initial_changes
 git branch
-git remote add initial_changes https://github.com/FEDEVEL/imx6rex-yocto-uboot-sabresd.git
+git remote add initial_changes https://github.com/FEDEVEL/imx6-uboot-2014.01.git
 ```
 
 Just to test if everything is working oki, make a change in one of the files(e.g. change name of the board):

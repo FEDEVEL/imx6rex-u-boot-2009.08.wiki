@@ -110,3 +110,43 @@ fedevel@fedevel-ubuntu:~/ltib/rpm/BUILD$
 cd imx6rex-u-boot-2009.08
 git checkout 11e7bdf1eb9643ad95aedd393da10d815a5fe126
 ```
+
+"Fork" my own repository
+```
+git clone -b u-boot-2gb https://github.com/FEDEVEL/imx6rex-u-boot-2009.08.git
+mv imx6rex-u-boot-2009.08 imx6tinyrex-u-boot-2009.08
+cd imx6tinyrex-u-boot-2009.08/
+rm -rf .git
+rm -rf .gitignore
+rm -rf .gitsaved/
+git init
+git add .
+git commit -m 'Initial commit: A clone of iMX6 Rex u-boot-2gb'
+git remote add origin https://github.com/FEDEVEL/imx6tinyrex-u-boot-2009.08.git
+git push -f origin master
+git branch u-boot-2gb
+git push origin u-boot-2gb
+git checkout u-boot-2gb
+git branch
+
+cd ..
+cd tiny-u-boot-2009.08-updated-and-working/
+rm -rf .git
+cd ..
+cd imx6tinyrex-u-boot-2009.08
+sudo cp -prv .git ../tiny-u-boot-2009.08-updated-and-working/
+cd ..
+cd tiny-u-boot-2009.08-updated-and-working/
+make ARCH=arm CROSS_COMPILE=/opt/freescale/usr/local/gcc-4.6.2-glibc-2.13-linaro-multilib-2011.12/fsl-linaro-toolchain/bin/arm-none-linux-gnueabi- distclean
+git branch
+git add .
+git commit -m 'Initial changes from Rex to Tiny'
+git diff origin/u-boot-2gb
+git push origin u-boot-2gb
+git pull origin u-boot-2gb
+
+TEST IT
+git clone -b u-boot-2gb https://github.com/FEDEVEL/imx6tinyrex-u-boot-2009.08.git
+cd imx6tinyrex-u-boot-2009.08/
+./build_u-boot.sh
+```

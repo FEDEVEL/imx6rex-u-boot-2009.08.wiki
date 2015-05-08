@@ -111,7 +111,7 @@ cd imx6rex-u-boot-2009.08
 git checkout 11e7bdf1eb9643ad95aedd393da10d815a5fe126
 ```
 
-"Fork" my own repository
+"Fork" my own repository (used when I was starting Tiny, based on Rex)
 ```
 git clone -b u-boot-2gb https://github.com/FEDEVEL/imx6rex-u-boot-2009.08.git
 mv imx6rex-u-boot-2009.08 imx6tinyrex-u-boot-2009.08
